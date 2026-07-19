@@ -1,0 +1,144 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                           MouseLink                                ║
+║   Un singur mouse și o singură tastatură pentru 2 PC-uri           ║
+╚══════════════════════════════════════════════════════════════════╝
+
+Cu MouseLink poți controla două calculatoare cu un singur mouse și o
+singură tastatură. Împingi mouse-ul peste marginea ecranului și treci
+automat pe celălalt PC – exact ca și cum ar fi un singur calculator cu
+două monitoare.
+
+E gândit să fie SIMPLU: nu trebuie să configurezi nimic complicat,
+nici IP-uri, nici porturi. Cele două PC-uri se găsesc singure în rețea.
+
+
+────────────────────────────────────────────────────────────────────
+ CE ÎȚI TREBUIE
+────────────────────────────────────────────────────────────────────
+ • 2 PC-uri cu Windows 10 sau 11
+ • Ambele conectate la aceeași rețea (același router / Wi-Fi sau cablu)
+ • Fișierul MouseLink.exe copiat pe FIECARE dintre cele două PC-uri
+
+
+────────────────────────────────────────────────────────────────────
+ CUM SE INSTALEAZĂ (durează 1 minut)
+────────────────────────────────────────────────────────────────────
+
+ 1. Copiază MouseLink.exe pe AMBELE calculatoare
+    (de exemplu pe Desktop). Nu trebuie „instalat” – doar dublu-click.
+
+ 2. Pe PC-ul PRINCIPAL (cel la care sunt legate mouse-ul și tastatura):
+       • Dublu-click pe MouseLink.exe
+       • La întrebare „Este acesta PC-ul PRINCIPAL?” alege  DA
+
+ 3. Pe PC-ul al DOILEA (cel pe care vrei să-l controlezi):
+       • Dublu-click pe MouseLink.exe
+       • La aceeași întrebare alege  NU
+       • Dacă Windows întreabă despre firewall, apasă
+         „Allow access” / „Permite accesul”.
+
+ 4. Gata! Lângă ceas (jos-dreapta, zona de notificări) apare iconița
+    MouseLink pe ambele PC-uri. Când scrie „Conectat ✓”, funcționează.
+
+
+────────────────────────────────────────────────────────────────────
+ STATUSUL CONEXIUNII (iconița de lângă ceas)
+────────────────────────────────────────────────────────────────────
+ Culoarea iconiței îți arată din prima starea:
+
+   • ALBASTRU (i)  = Conectat ✓ — totul e în regulă
+   • GALBEN  (!)  = Deconectat — caut / aștept celălalt PC
+   • ROȘU    (x)  = Problemă (ex: portul de rețea e ocupat)
+
+ Treci cu mouse-ul peste iconiță ca să vezi textul exact, de exemplu:
+   „MouseLink (Principal) — ACTIV → controlezi celălalt PC”
+   „MouseLink (Principal) — BLOCAT pe acest PC…”
+   „MouseLink (Secundar) — Conectat ✓ — controlat de PC-ul principal”
+
+ Când se conectează sau pică legătura, apare și un mic mesaj popup
+ lângă ceas, ca să știi imediat dacă e vreo problemă.
+
+
+────────────────────────────────────────────────────────────────────
+ CUM SE FOLOSEȘTE
+────────────────────────────────────────────────────────────────────
+
+ ► TRECEREA PE CELĂLALT PC
+   Împinge mouse-ul peste marginea din STÂNGA a ecranului. Cursorul
+   „sare” pe celălalt calculator. Ca să te întorci, du mouse-ul înapoi
+   peste marginea opusă. Tastatura merge automat pe PC-ul pe care
+   se află cursorul în acel moment.
+
+   (Dacă celălalt PC e de fapt în DREAPTA, schimbi ușor din iconiță –
+    vezi mai jos.)
+
+ ► BUTONUL DE BLOCARE:  tasta  SCROLL LOCK
+   Apeși Scroll Lock o dată → se BLOCHEAZĂ pe PC-ul pe care ești acum
+   (nu mai poți ieși din el, mouse-ul și tastatura rămân „lipite” acolo).
+   Apeși Scroll Lock încă o dată → se DEBLOCHEAZĂ și poți trece iar pe
+   celălalt monitor.
+
+   De fiecare dată apare un mesaj scurt pe ecran (BLOCAT / DEBLOCAT) și
+   se aude un scurt beep, ca să știi în ce stare ești.
+
+
+────────────────────────────────────────────────────────────────────
+ SETĂRI (click pe iconița MouseLink de lângă ceas)
+────────────────────────────────────────────────────────────────────
+   • Blochează / Deblochează  (același lucru ca tasta Scroll Lock)
+   • Celălalt PC este în STÂNGA / în DREAPTA
+   • Pornește automat cu Windows  (bifează ca să pornească singur)
+   • Schimbă rolul acestui PC (principal / secundar)
+   • Ieșire
+
+
+────────────────────────────────────────────────────────────────────
+ DACĂ NU MERGE
+────────────────────────────────────────────────────────────────────
+ • Scrie „Deconectat” mereu?
+     – Verifică să fie pornit MouseLink pe AMBELE PC-uri.
+     – Verifică să fie în aceeași rețea (același router).
+     – La primul pornire, acceptă cererea de firewall de la Windows
+       (Allow access). Dacă ai ratat-o: Windows Defender Firewall →
+       „Allow an app…” → bifează MouseLink pentru rețea Privată.
+
+ • Mouse-ul nu se mișcă pe celălalt PC, dar scrie „Conectat”?
+     – Asigură-te că pe PC-ul controlat ai ales „NU” (secundar), iar pe
+       celălalt „DA” (principal). Poți schimba din iconiță → „Schimbă
+       rolul acestui PC”.
+
+ • Nu se blochează la Scroll Lock / mouse-ul nu e interceptat?
+     – Închide MouseLink și pornește-l din nou cu click-dreapta →
+       „Run as administrator” (Rulează ca administrator). Unele jocuri
+       sau programe pornite ca administrator au nevoie de asta.
+
+ • JOCURI (ex: Metin2) pe PC-ul principal:
+     Când treci pe celălalt PC, MouseLink „parchează” cursorul fizic în
+     colțul din stânga-sus și îl ține pe loc, ca să NU mai rămână peste
+     fereastra jocului și să nu-i mai fure click-urile. Recomandări:
+       – Rulează MouseLink „ca administrator” (mai ales dacă jocul e
+         pornit tot ca administrator), altfel Windows nu-i lasă să
+         intercepteze tastele/click-urile deasupra jocului.
+       – Jocul e cel mai bine în mod FERESTRĂ (windowed) sau
+         „fullscreen fără margini”, NU „fullscreen exclusiv”. În
+         fullscreen exclusiv, unele jocuri citesc mouse-ul direct de la
+         placă și niciun program (nici Barrier) nu poate bloca 100%.
+       – Dacă tot vrei să rămâi pe jocul de pe PC-ul principal, apasă
+         Scroll Lock (BLOCAT) și mouse-ul rămâne fix acolo.
+
+
+────────────────────────────────────────────────────────────────────
+ OBSERVAȚII
+────────────────────────────────────────────────────────────────────
+ • Fișierul „config.json” apare lângă .exe după prima pornire – acolo
+   se rețin setările (rol, stânga/dreapta). Nu trebuie să-l atingi.
+ • MouseLink transmite mișcările mouse-ului și tastele doar în rețeaua
+   ta locală, între cele două PC-uri. Nu trimite nimic pe internet.
+ • Windows SmartScreen ar putea afișa „Windows a protejat PC-ul” la
+   prima pornire (pentru că .exe-ul nu e semnat). Apasă „More info” →
+   „Run anyway” / „Informații suplimentare” → „Executați oricum”.
+
+ În folderul „src” ai și codul sursă complet (Go), dacă vrei să-l
+ modifici sau recompilezi.
+
+ Distracție plăcută!
