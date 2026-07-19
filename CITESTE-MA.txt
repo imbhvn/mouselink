@@ -72,6 +72,13 @@ nici IP-uri, nici porturi. Cele două PC-uri se găsesc singure în rețea.
    (Dacă celălalt PC e de fapt în DREAPTA, schimbi ușor din iconiță –
     vezi mai jos.)
 
+ ► TASTATURA NU MERGE ÎN METIN (sau alt joc)?
+   Din iconița MouseLink de pe PC-ul SECUNDAR ai opțiunea „Mod tastare”:
+     • JOC (scancode) — implicit, bun pentru Metin și alte jocuri
+     • TEXT (VK)      — bun pentru scris normal (documente, browser)
+   Dacă tastele nu merg în joc, lasă pe JOC. Dacă la scris normal apar
+   probleme cu Shift/majuscule, comută pe TEXT. (Se schimbă instant.)
+
  ► BUTONUL DE BLOCARE:  tasta  SCROLL LOCK
    Apeși Scroll Lock o dată → se BLOCHEAZĂ pe PC-ul pe care ești acum
    (nu mai poți ieși din el, mouse-ul și tastatura rămân „lipite” acolo).
@@ -86,10 +93,50 @@ nici IP-uri, nici porturi. Cele două PC-uri se găsesc singure în rețea.
  SETĂRI (click pe iconița MouseLink de lângă ceas)
 ────────────────────────────────────────────────────────────────────
    • Blochează / Deblochează  (același lucru ca tasta Scroll Lock)
-   • Celălalt PC este în STÂNGA / în DREAPTA
+   • Celălalt PC este în STÂNGA / în DREAPTA        (doar pe principal)
+   • Mod tastare: JOC / TEXT                        (doar pe secundar)
+   • Repornește ca administrator                    (doar pe secundar)
+   • Permite controlul ferestrelor UAC              (doar pe secundar)
    • Pornește automat cu Windows  (bifează ca să pornească singur)
+   • Verifică actualizări acum
    • Schimbă rolul acestui PC (principal / secundar)
    • Ieșire
+
+
+────────────────────────────────────────────────────────────────────
+ ACTUALIZĂRI AUTOMATE (auto-update)
+────────────────────────────────────────────────────────────────────
+ MouseLink se actualizează SINGUR. La fiecare pornire verifică dacă
+ există o versiune nouă și, dacă da, o descarcă, o instalează și se
+ repornește automat — apoi reface conexiunea. Nu trebuie să faci nimic.
+
+ Poți forța verificarea oricând: iconița MouseLink → „Verifică
+ actualizări acum”.
+
+ SIGURANȚĂ (ca să NU rămâi fără acces la al 2-lea PC): dacă o versiune
+ nouă nu pornește corect, MouseLink revine AUTOMAT la versiunea veche,
+ care mergea. Practic nu poți rămâne blocat.
+
+ Actualizările vin de aici:
+   https://github.com/imbhvn/mouselink/releases
+
+
+────────────────────────────────────────────────────────────────────
+ CONTROLUL FERESTRELOR UAC (când apare „Vrei să permiți...?”)
+────────────────────────────────────────────────────────────────────
+ În mod normal, Windows afișează ferestrele UAC pe un „ecran securizat”
+ pe care NICIUN program nu-l poate controla de la distanță (nici Barrier).
+ De aceea, când pe al 2-lea PC apare un UAC, mouse-ul și tastatura par
+ „blocate”.
+
+ Ca să poți controla și ferestrele UAC de pe al 2-lea PC:
+   1. Pe PC-ul secundar: iconița MouseLink → „Repornește ca administrator”.
+   2. Apoi: iconița MouseLink → „Permite controlul ferestrelor UAC”.
+ Gata — de acum poți apăsa „Da/Nu” în ferestrele UAC de la distanță.
+
+ (Notă: asta dezactivează „Secure Desktop” pentru prompturile UAC pe
+  acel PC — un mic compromis de securitate. Poți reveni oricând bifând
+  din nou aceeași opțiune.)
 
 
 ────────────────────────────────────────────────────────────────────
