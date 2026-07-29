@@ -24,8 +24,12 @@ nici IP-uri, nici porturi. Cele două PC-uri se găsesc singure în rețea.
  CUM SE INSTALEAZĂ (durează 1 minut)
 ────────────────────────────────────────────────────────────────────
 
- 1. Copiază MouseLink.exe pe AMBELE calculatoare
-    (de exemplu pe Desktop). Nu trebuie „instalat” – doar dublu-click.
+ 1. Copiază ÎNTREG folderul MouseLink pe AMBELE calculatoare
+    (de exemplu pe Desktop). Nu trebuie „instalat” – doar dublu-click pe
+    MouseLink.exe.
+    IMPORTANT: ține fișierele împreună în același folder. Pe lângă
+    MouseLink.exe mai sunt „interception.dll” și „install-interception.exe”,
+    necesare ca tastatura să meargă în jocuri (Metin) pe PC-ul secundar.
 
  2. Pe PC-ul PRINCIPAL (cel la care sunt legate mouse-ul și tastatura):
        • Dublu-click pe MouseLink.exe
@@ -73,11 +77,22 @@ nici IP-uri, nici porturi. Cele două PC-uri se găsesc singure în rețea.
     vezi mai jos.)
 
  ► TASTATURA NU MERGE ÎN METIN (sau alt joc)?
-   Din iconița MouseLink de pe PC-ul SECUNDAR ai opțiunea „Mod tastare”:
-     • JOC (scancode) — implicit, bun pentru Metin și alte jocuri
-     • TEXT (VK)      — bun pentru scris normal (documente, browser)
-   Dacă tastele nu merg în joc, lasă pe JOC. Dacă la scris normal apar
-   probleme cu Shift/majuscule, comută pe TEXT. (Se schimbă instant.)
+   Jocuri ca Metin2 IGNORĂ tastele trimise „software” (SendInput) — primesc
+   doar mouse-ul. Ca să meargă și tastele, ai nevoie de driverul de joc
+   „Interception” (același folosit de bot-ul de pescuit). Se instalează O
+   SINGURĂ DATĂ pe PC-ul SECUNDAR:
+
+     1. Iconița MouseLink (pe secundar) → „Instalează driverul de joc”.
+     2. Apasă „Da” la UAC.
+     3. REPORNEȘTE calculatorul (obligatoriu — e driver de kernel).
+     4. După restart, în meniu trebuie să scrie „Driver de joc: ACTIV ✓”.
+
+   (Dacă ai deja Interception instalat de la bot-ul de pescuit, MouseLink îl
+    folosește automat — nu mai trebuie să instalezi nimic.)
+
+   „Mod tastare” din meniu (pe secundar):
+     • JOC (driver) — implicit; folosește driverul → merge în Metin
+     • TEXT (VK)    — pentru scris normal (dacă vreodată ai probleme cu Shift)
 
  ► BUTONUL DE BLOCARE:  tasta  SCROLL LOCK
    Apeși Scroll Lock o dată → se BLOCHEAZĂ pe PC-ul pe care ești acum
@@ -97,10 +112,28 @@ nici IP-uri, nici porturi. Cele două PC-uri se găsesc singure în rețea.
    • Mod tastare: JOC / TEXT                        (doar pe secundar)
    • Repornește ca administrator                    (doar pe secundar)
    • Permite controlul ferestrelor UAC              (doar pe secundar)
-   • Pornește automat cu Windows  (bifează ca să pornească singur)
+   • Repornește ca administrator                    (pe ambele PC-uri)
+   • Pornește mereu ca administrator  (implicit BIFAT)
+   • Pornește automat cu Windows (ca admin)  (bifează ca să pornească singur)
    • Verifică actualizări acum
    • Schimbă rolul acestui PC (principal / secundar)
    • Ieșire
+
+
+────────────────────────────────────────────────────────────────────
+ RULARE CA ADMINISTRATOR (implicit)
+────────────────────────────────────────────────────────────────────
+ MouseLink pornește ACUM automat „ca administrator”. E nevoie ca:
+   - pe PC-ul principal să poată bloca tastele și peste jocuri/aplicații
+     pornite ca administrator (altfel s-ar putea tasta și pe principal);
+   - pe PC-ul secundar să poată controla ferestrele UAC și driverul de joc.
+
+ La un dublu-click normal va apărea o fereastră UAC (apasă «Da»).
+ Ca să NU mai apară UAC la fiecare pornire, folosește „Pornește automat
+ cu Windows (ca admin)” — atunci pornește elevat la logon, FĂRĂ UAC.
+
+ Dacă vrei să nu mai pornească ca administrator, debifează „Pornește
+ mereu ca administrator” din meniu.
 
 
 ────────────────────────────────────────────────────────────────────
@@ -158,6 +191,14 @@ nici IP-uri, nici porturi. Cele două PC-uri se găsesc singure în rețea.
      – Închide MouseLink și pornește-l din nou cu click-dreapta →
        „Run as administrator” (Rulează ca administrator). Unele jocuri
        sau programe pornite ca administrator au nevoie de asta.
+
+ • Se tastează și pe PC-ul PRINCIPAL când sunt pe cel secundar?
+     În mod normal, cât timp ești pe PC-ul secundar, MouseLink BLOCHEAZĂ
+     tastele pe principal (nu ajung în aplicațiile de acolo). Excepție: dacă
+     pe principal ai o aplicație/joc pornit CA ADMINISTRATOR, Windows nu lasă
+     un program obișnuit să-i blocheze tastele. Soluție: pe PC-ul PRINCIPAL,
+     iconița MouseLink → „Repornește ca administrator”. Așa blocarea merge
+     inclusiv peste aplicațiile pornite ca administrator.
 
  • JOCURI (ex: Metin2) pe PC-ul principal:
      Când treci pe celălalt PC, MouseLink „parchează” cursorul fizic în
