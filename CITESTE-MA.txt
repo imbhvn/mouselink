@@ -76,6 +76,20 @@ nici IP-uri, nici porturi. Cele două PC-uri se găsesc singure în rețea.
    (Dacă celălalt PC e de fapt în DREAPTA, schimbi ușor din iconiță –
     vezi mai jos.)
 
+ ► TASTELE ȚINUTE APĂSAT NU TREC DINTR-UN PC ÎN ALTUL
+   Cele două calculatoare se comportă ca DOUĂ CONTROALE COMPLET SEPARATE.
+   Dacă ții o tastă (sau un buton de mouse) apăsată exact când treci pe
+   celălalt PC, comanda aceea este ANULATĂ:
+
+     • nu rămâne „lipită” pe PC-ul de pe care pleci
+       (în GTA, personajul nu mai fuge la nesfârșit spre stânga);
+     • nu începe să se repete pe PC-ul pe care ajungi
+       (nu mai apasă spațiul singur acolo).
+
+   Tasta redevine normală imediat ce o ridici și o apeși din nou. La fel
+   se întâmplă și când te întorci înapoi. Scroll Lock (blocarea) face
+   excepție — el funcționează mereu, oriunde ai fi.
+
  ► TASTATURA NU MERGE ÎN METIN (sau alt joc)?
    Jocuri ca Metin2 IGNORĂ tastele trimise „software” (SendInput) — primesc
    doar mouse-ul. Ca să meargă și tastele, ai nevoie de driverul de joc
